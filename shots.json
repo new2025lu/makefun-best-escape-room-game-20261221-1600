@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover" },
+  { "name": "2-keypad-safe.jpg", "query": "?shot=safe" },
+  { "name": "3-clock-dial.jpg", "query": "?shot=clock" },
+  { "name": "4-three-locks.jpg", "query": "?shot=door" }
+]
