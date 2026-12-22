@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ninth Bell — an escape room</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="topbar">
+    <div id="title-block">
+      <h1>The Ninth Bell</h1>
+      <p id="subtitle">The lighthouse keeper's study, locked from the inside</p>
+    </div>
+    <div id="status-block">
+      <div id="objective">Objective: find a way through the three-lock door.</div>
+      <div id="meta"><span id="timer">00:00</span><span id="locks">Locks 0 / 3</span>
+      <button id="hint-btn" type="button">Hint</button>
+      <button id="sound-btn" type="button">Sound on</button>
+      <button id="restart-btn" type="button">Restart</button></div>
+    </div>
+  </header>
+  <section id="room-wrap">
+    <canvas id="room" width="1280" height="640"></canvas>
+    <div id="zoom" hidden></div>
+    <div id="toast" hidden></div>
+  </section>
+  <footer id="bottombar">
+    <div id="message">The door has three locks. The room must hold three answers.</div>
+    <div id="inventory" aria-label="Inventory"></div>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
